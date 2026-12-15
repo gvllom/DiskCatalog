@@ -3,6 +3,15 @@
     <channel>
         <title>Disk Catalog</title>
         <item>
+            <title>1.9</title>
+            <pubDate>Tue, 15 Dec 2026 23:48:39 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/gvllom/DiskCatalog/releases/download/v1.9/DiskCatalog-1.9.zip" type="application/octet-stream" sparkle:edSignature="xKMWdPwfHLhjM2acZ3YQgtYdoNpgvBXa/TRBHXGoQaajBP2CuwL3ZB9No3SPzO2oVAs0HkurDfpSk5Zro++eCw==" length="1726888"/>
+        </item>
+        <item>
             <title>1.8.2</title>
             <pubDate>Tue, 13 Oct 2026 11:15:08 +0200</pubDate>
             <sparkle:version>7</sparkle:version>
